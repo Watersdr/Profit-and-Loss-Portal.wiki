@@ -1,0 +1,1 @@
+[Project Plan as PDF](https://github.com/Watersdr/Profit-and-Loss-Portal/blob/master/Design%20Documents/ProjectPlan.pdf)
